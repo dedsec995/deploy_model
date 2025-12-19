@@ -1,0 +1,38 @@
+# Python bytecode and compilation artifacts
+*.pyc
+__pycache__/
+
+
+# Distributions and packaging
+.Python
+build/
+dist/
+eggs/
+*.egg
+*.egg-info/
+
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+# other common names might be included here
+
+
+# Editor or IDE specific files
+.idea/  # For PyCharm
+.vscode/ # For VS Code (consider using a global gitignore instead)
+*.swp   # For Vim
+
+
+# Runtime and log files
+*.log
+.coverage
+.tox/
+/htmlcov/
+
+
+# Secret management
+.env # Environment variables file
+
